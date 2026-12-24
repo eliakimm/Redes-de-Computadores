@@ -1,0 +1,3 @@
+A captura 1 apresenta uma demonstração de uma partida completa, na partida em questão 2 jogadores são desconectados.
+
+-A desconexão dos players não afeta o partida mesmo que o host que criou a partida seja desconectado.
