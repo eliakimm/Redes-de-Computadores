@@ -1,0 +1,3 @@
+A captura 2 demonstra uma partida já iniciada com servidor de lobby desativado.
+
+OBS: o terminal do servidor pode ser visto no canto superior a direita. 
